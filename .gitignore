@@ -1,0 +1,8 @@
+# Ignore VS Code editor settings
+.vscode/
+
+# Ignore Maven compiled outputs
+target/
+
+# Ignore all compiled class files (just to be extra safe!)
+*.class
